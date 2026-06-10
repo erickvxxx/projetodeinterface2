@@ -1,0 +1,32 @@
+.btn-custom:hover {
+    background-color: #2e0058;
+    color: #fdfdfd;
+}
+
+.nav-link.btn2-custom:hover {
+    color: #ffffff;
+}
+.nav-link.btn2-custom {
+    color: #a5a4a4;
+}
+
+.btn-custom {
+    background-color: #390061;
+    color: #d1d0d0;
+}
+
+.marca {
+    background-color: #390061;
+}
+
+body {
+    overflow-y: scroll;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+footer {
+    margin-top: auto;
+}
+    
